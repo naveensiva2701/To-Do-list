@@ -1,0 +1,126 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color:rgba(179, 225, 255, 0.925) ;
+  margin:0;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: rgb(250, 243, 243);
+}
+
+.app-container{
+  background-color: rgb(255, 255, 255);
+  padding: 25px;
+  border-radius: 2%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  height: 100%;
+  max-height: 500px;
+  text-align: center;
+}
+
+h1{
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 2em;
+}
+
+.input-container{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-container input[type="text"]{
+  flex-grow: 1;
+  padding: 10px 15px;
+  border: 1px solid #9b9b9b;
+  border-radius: 1rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.input-container input[type='text']:focus{
+  border-color: #409eff;
+}
+
+.add-btn{
+  padding: 10px 20px;
+  background-color: #409eff;
+  color: whitesmoke;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.add-btn:hover{
+  background-color: #337ecc;
+}
+
+.todo-list{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.todo-list li{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  background-color: #f9fafc;
+  border: 1px solid #e4e7ed;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+  word-break: break-word;
+}
+.todo-list li:hover{
+  background-color: #f2f6fc;
+}
+.todo-list li span{
+  flex-grow: 1;
+  margin-right: 10px;
+}
+.todo-list li.completed span{
+  text-decoration: line-through;
+  color: #909399;
+}
+.todo-list li.completed{
+  background-color: #e9ecef;
+  border-color: #d3d9d0;
+}
+
+.delete-btn{
+  padding: 6px 12px;
+  background-color: #ff4545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease-in-out;
+
+}
+
+.delete-btn:hover{
+  background-color: #dd524d;
+}
+
+.todo-list:empty::after{
+  content: 'No tasks yet. Add some!';
+  display: block;
+  color: #909399;
+  text-align: center;
+  padding: 20px 0;
+  font-style: italic;
+}
